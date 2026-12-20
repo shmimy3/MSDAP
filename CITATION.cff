@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: >-
+  If you use MSDAP in your research, please cite the accompanying manuscript
+  and this software repository.
+type: software
+title: "MSDAP: A Data Augmentation and Spectral Preprocessing Strategy for MALDI-TOF-MS"
+abstract: >-
+  Core-module implementation of Pix2Pix-1D data augmentation and the
+  CBAM-enhanced MASC-Net encoder-decoder for adaptive denoising and baseline
+  correction of MALDI-TOF mass spectra.
+authors:
+  - family-names: Yang
+    given-names: Meibin
+    affiliation: "School of Intelligent Manufacturing, Xiamen University, Xiamen, China"
+  - family-names: Kuang
+    given-names: Haoyuan
+    affiliation: "School of Intelligent Manufacturing, Xiamen University, Xiamen, China"
+  - family-names: Zhang
+    given-names: Chentao
+    affiliation: "School of Intelligent Manufacturing, Xiamen University, Xiamen, China"
+  - family-names: Xu
+    given-names: Zhouyi
+    orcid: "https://orcid.org/0000-0001-5013-868X"
+    affiliation: "School of Intelligent Manufacturing, Xiamen University, Xiamen, China"
+  - family-names: Yin
+    given-names: Zhibin
+    orcid: "https://orcid.org/0000-0002-2434-4495"
+    affiliation: "Department of Chemistry, College of Chemistry and Chemical Engineering, Xiamen University, Xiamen, China"
+  - family-names: Hang
+    given-names: Wei
+    affiliation: "Department of Chemistry, College of Chemistry and Chemical Engineering, Xiamen University, Xiamen, China"
+version: "0.1.0"
+date-released: "2026-12-20"
+repository-code: "https://github.com/shmimy3/MSDAP"
+url: "https://github.com/shmimy3/MSDAP"
+license: MIT
+keywords:
+  - MALDI-TOF-MS
+  - mass spectrometry
+  - spectral preprocessing
+  - denoising
+  - baseline correction
+  - data augmentation
+  - deep learning
+  - Pix2Pix
+  - CBAM

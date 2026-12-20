@@ -1,0 +1,36 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Training outputs and checkpoints
+runs/
+outputs/
+*.pth
+*.pt
+*.ckpt
+*.log
+
+# Datasets and saved spectra (keep them out of ordinary Git history;
+# archive them separately if they need to be shared)
+*.npz
+*.npy
+
+# Notebook checkpoints
+.ipynb_checkpoints/
